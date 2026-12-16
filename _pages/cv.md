@@ -44,9 +44,9 @@ Publications
 
 Awards
 ======
+* 2026: COSS Council Chair's Award (4th Place), AutoRace 2026
 * 2026: Grand Prize (1st Place), SEA:ME Hackathon
 * 2026: Outstanding Presentation Paper Award (Poster Division), KSAE Spring Conference 2026
-* 2026: COSS Council Chair's Award (4th Place), AutoRace 2026
 * 2025: Silver Award (4th Place), SEA:ME Hackathon
 * 2024: Grand Prize (1st Place), 2024 National University Student UAM Olympiad &mdash; Social Acceptance Division
 
